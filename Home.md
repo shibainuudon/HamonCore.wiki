@@ -72,7 +72,7 @@ https://fathy.fr/carbonyl
 |scoped_allocator|0%|
 |semaphore|0%|
 |set|100%|
-|shared_mutex|?%|
+|shared_mutex|100%|
 |simd|0%|
 |source_location|0%|
 |span|100%|
