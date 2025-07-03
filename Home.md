@@ -66,10 +66,10 @@ https://fathy.fr/carbonyl
 |queue|100%|
 |random|?%|
 |ranges|?%|
-|ratio|?%|
+|ratio|100%|
 |rcu|0%|
 |regex|0%|
-|scoped_allocator|0%|
+|scoped_allocator|100%|
 |semaphore|0%|
 |set|100%|
 |shared_mutex|100%|
