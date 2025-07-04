@@ -85,7 +85,7 @@ https://fathy.fr/carbonyl
 |sstream|0%|
 |stack|100%|
 |stacktrace|0%|
-|stdexcept|?%|
+|stdexcept|100%|
 |stdfloat|0%|
 |stop_token|0%|
 |streambuf|0%|
