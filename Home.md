@@ -1,4 +1,9 @@
-Welcome to the HamonCore wiki!
+
+`std`を使わざるを得ないもの
+
+* tuple_size, tuple_element : 構造化束縛を使うために必要
+* initializer_list
+* allocator : コンパイラマジックによってconstexprになっているので
 
 資料
 
