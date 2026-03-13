@@ -34,8 +34,8 @@ https://fathy.fr/carbonyl
 |execution|0%|
 |expected|100%|
 |filesystem|0%|
-|flat_map|WIP|
-|flat_set|0%|
+|flat_map|100%|
+|flat_set|100%|
 |format|0%|
 |forward_list|100%|
 |fstream|0%|
@@ -43,7 +43,7 @@ https://fathy.fr/carbonyl
 |future|0%|
 |generator|0%|
 |hazard_pointer|0%|
-|hive|0%|
+|hive|100%|
 |initializer_list|0%|
 |inplace_vector|100%|
 |iomanip|?%|
@@ -102,7 +102,7 @@ https://fathy.fr/carbonyl
 |unordered_map|100%|
 |unordered_set|100%|
 |utility|?%|
-|valarray|0%|
+|valarray|100%|
 |variant|100%|
 |vector|100%|
 |version|0%|
